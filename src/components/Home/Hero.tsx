@@ -1,5 +1,6 @@
 import { useRef } from 'react'
 import BurnReveal from './BurnReveal'
+import LogoMark from "../../white-logoFull.svg"
 
 
 /**
@@ -28,7 +29,7 @@ function Hero() {
             ">
             {/* @container makes cqw units inside measure THIS box, not the viewport */}
             <div className="@container min-h-[75svh] relative z-10 w-full flex flex-col items-center justify-center md:min-h-[80svh] gap-4 select-none md:px-12">
-                <img src="/src/white-logoFull.svg" alt="Logo" className={`w-[90svw]`}/>
+                <img src={LogoMark} alt="Logo" className={`w-[90svw]`}/>
             </div>
 
             <BurnReveal
