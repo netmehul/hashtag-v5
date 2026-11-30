@@ -34,7 +34,7 @@ function Hero() {
 
             <BurnReveal
                 containerRef={sectionRef}
-                videoSrc="/videos/HDV2hero-burn.mp4"
+                videoSrc="/videos/Fixed-HDV2hero-burn.mp4"
                 radius={320}
                 decay={0.5}
             />
