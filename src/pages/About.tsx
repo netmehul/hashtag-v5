@@ -108,7 +108,6 @@ const pad = (n: number) => String(n).padStart(2, "0");
 /*                                                                     */
 /*  Spacing note: vertical space between text elements is made with    */
 /*  flex/grid `gap` and `padding`, never `margin` on <p>/<h*>, because */
-/*  global CSS resets (p, h1…h6 { margin: 0 }) can silently override   */
 /*  Tailwind's margin utilities.                                       */
 /* ------------------------------------------------------------------ */
 
@@ -308,7 +307,7 @@ function About() {
   }, []);
 
   return (
-    <main ref={rootRef} style={DARK_THEME} className="bg-background text-foreground">
+    <main ref={rootRef} style={DARK_THEME} className=" overflow-hidden text-foreground">
       {/* ---------------------------------------------------------- */}
       {/* 1 · Hero                                                    */}
       {/* ---------------------------------------------------------- */}
