@@ -124,6 +124,8 @@ The current metrics are `13+ Years of experience`, `4000+ Successful events`, `4
 
 Step progress, Back/Continue controls, validation, animated transitions, a hidden honeypot, sending/error states, and a success screen are handled in the page. `src/lib/submitBrief.ts` POSTs the brief as JSON to `VITE_FORM_ENDPOINT` when configured; without it, the browser opens a prefilled `mailto:` message addressed to `CONTACT.email`. Contact email, phone, studio location/hours, budgets, and timelines are currently placeholders in `src/data/contact.ts`. This is a form integration option, not a built-in backend.
 
+The page presents a responsive display heading and services marquee above a bordered, pointer-lit form panel. The current question and answer area becomes a two-column layout at desktop widths and stacks on smaller screens. Reduced-motion preferences shorten/disable the GSAP transitions. Email, phone, and studio details are repeated below the form as direct contact options.
+
 ## What We Do service showcase
 
 `src/components/Home/WhatWeDo.tsx` renders after About. Its six service records (title, description, image, two tags, and optional tag colors) are defined in `src/data/whatWeDo.ts`; the images live under `public/images/whatWeDo/`.
@@ -174,7 +176,7 @@ Step progress, Back/Continue controls, validation, animated transitions, a hidde
 - Brand assets: `public/logoIcon.svg`, `public/logoFull.svg`, `public/favicon.svg`, `public/icons.svg`.
 - Season Sans files: `public/fonts/SeasonSans/`; Geist comes from `@fontsource-variable/geist`.
 - `src/index.css` defines Tailwind theme colors, font tokens, global reset, and CTA styles. Body defaults are black/white; Home changes theme tokens as it scrolls.
-- Page and component line-height utilities use Tailwind's `leading-tight`.
+- `leading-tight` is the standard line-height utility; selected oversized display headings use `leading-none`.
 - `src/App.css` remains Vite starter CSS and its selectors do not appear in the current UI.
 
 ## Source map

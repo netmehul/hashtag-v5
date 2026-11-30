@@ -5,6 +5,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 import { partners } from "../../data/partners";
+import CTAButton from "../CTAButton.tsx";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -85,9 +86,17 @@ export default function Partners() {
         >
           Trusted by <br /> great brands
         </h2>
-        <p className="max-w-xs text-sm leading-tight opacity-60">
-          The brands and organisations we&apos;ve partnered with to bring ideas to life.
-        </p>
+          <CTAButton
+            variant="primary"
+            width="fit"
+            size="sm"
+            to="/clients"
+          >
+              See More
+          </CTAButton>
+        {/*<p className="max-w-xs text-sm leading-tight opacity-60">*/}
+        {/*  The brands and organisations we&apos;ve partnered with to bring ideas to life.*/}
+        {/*</p>*/}
       </header>
 
       <div
@@ -106,7 +115,7 @@ export default function Partners() {
           }}
         />
 
-        {partners.map((p) => {
+        {partners.slice(0,12).map((p) => {
           const logo = (
             <span
               role="img"
@@ -127,7 +136,7 @@ export default function Partners() {
 
           const inner = (
             <>
-              <span className="absolute left-4 top-4 font-mono text-[11px] tabular-nums text-foreground/40 md:left-5 md:top-5">
+              <span className="absolute hidden left-4 top-4 font-mono text-[11px] tabular-nums text-foreground/40 md:left-5 md:top-5">
                 {p.id}
               </span>
               <div className="h-[35%] w-full text-foreground/75 transition-colors duration-500">

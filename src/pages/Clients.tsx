@@ -127,10 +127,7 @@ export default function Clients() {
 
           const inner = (
             <>
-              <span className="absolute left-4 top-4 font-mono text-[11px] tabular-nums text-white/40 md:left-5 md:top-5">
-                {p.id}
-              </span>
-              <div className="h-[35%] w-[85%] text-white/65 transition-colors duration-500">
+              <div className="h-[35%] w-full text-white/65 transition-colors duration-500">
                 {logo}
               </div>
             </>

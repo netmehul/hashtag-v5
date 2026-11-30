@@ -31,7 +31,7 @@ The front-end for the HASHTAG Eventz agency and brand-experience website. The Ho
 - Lenis
 - Geist Variable and local Season Sans files
 
-Page and component text uses Tailwind's `leading-tight` utility for line height.
+`leading-tight` is the standard line-height utility; selected oversized display headings use `leading-none`.
 
 ## Getting started
 
@@ -109,6 +109,8 @@ Unknown paths have no dedicated not-found page. The shared Footer CTA still targ
 ## Contact page
 
 `src/pages/Contact.tsx` guides visitors through four steps: selected services; budget and timeline; project brief and optional reference link; and contact details. It validates each step, includes a hidden honeypot field, and shows a confirmation state after submission.
+
+The page uses a responsive display heading and services marquee above a bordered brief panel. The panel places the current prompt beside its answer controls on desktop and stacks them on smaller screens; a cursor-following accent glow and step transitions add motion. Direct email, phone, and studio details appear below the form.
 
 `src/lib/submitBrief.ts` POSTs JSON to `VITE_FORM_ENDPOINT` when that environment variable is configured. Otherwise, it opens a prefilled email addressed to `CONTACT.email`. Edit the placeholder contact details, budget ranges, and timelines in `src/data/contact.ts`. The endpoint integration is optional; no API/backend is required for the email fallback.
 
