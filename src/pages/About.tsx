@@ -380,12 +380,6 @@ function About() {
                     ))}
                   </ul>
                 </div>
-                <span
-                  aria-hidden
-                  className="hidden h-11 w-11 items-center justify-center justify-self-end rounded-full border border-foreground/20 text-foreground/60 transition-[border-color,background-color,color,rotate] duration-500 group-hover:rotate-45 group-hover:border-accent group-hover:bg-accent group-hover:text-white md:col-span-2 md:flex"
-                >
-                  <Arrow className="h-4 w-4" />
-                </span>
               </li>
             ))}
           </ul>
